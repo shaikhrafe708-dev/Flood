@@ -1,0 +1,8 @@
+{
+  "enabled": true,
+  "ntfy_server": "https://ntfy.sh",
+  "ntfy_topic": "floodwatch-bd677f",
+  "telegram_token": "",
+  "telegram_chat": "",
+  "min_severity": "moderate"
+}

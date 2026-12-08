@@ -1,0 +1,1764 @@
+{
+  "region": "assam_brahmaputra",
+  "name": "Assam - Brahmaputra (Majuli)",
+  "bbox": [
+    93.6,
+    26.8,
+    94.6,
+    27.3
+  ],
+  "mode": "real",
+  "method": "unet",
+  "generated_at": 1796643932,
+  "seconds": 32.6,
+  "stats": {
+    "region_area_km2": 5481.1,
+    "permanent_water_km2": 784.58,
+    "flooded_km2": 1639.99,
+    "flooded_pct": 29.92,
+    "severity": "severe"
+  },
+  "images": {
+    "before": "/files/assam_brahmaputra/real/before.png?v=1796643932",
+    "after": "/files/assam_brahmaputra/real/after.png?v=1796643932",
+    "permanent": "/files/assam_brahmaputra/real/permanent.png?v=1796643932",
+    "flood": "/files/assam_brahmaputra/real/flood_0.png?v=1796643932"
+  },
+  "frames": [
+    {
+      "label": "After event",
+      "mask": "/files/assam_brahmaputra/real/flood_0.png?v=1796643932",
+      "flooded_km2": 1639.99
+    }
+  ],
+  "zones": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                93.6,
+                27.2
+              ],
+              [
+                93.71099137931034,
+                27.2
+              ],
+              [
+                93.71099137931034,
+                27.3
+              ],
+              [
+                93.6,
+                27.3
+              ],
+              [
+                93.6,
+                27.2
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Zone A1",
+          "kind": "grid",
+          "flooded_km2": 0.15,
+          "area_km2": 121.7,
+          "pct": 0.1,
+          "severity": "low"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                93.71099137931034,
+                27.2
+              ],
+              [
+                93.82198275862068,
+                27.2
+              ],
+              [
+                93.82198275862068,
+                27.3
+              ],
+              [
+                93.71099137931034,
+                27.3
+              ],
+              [
+                93.71099137931034,
+                27.2
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Zone A2",
+          "kind": "grid",
+          "flooded_km2": 0.38,
+          "area_km2": 121.7,
+          "pct": 0.3,
+          "severity": "low"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                93.82198275862068,
+                27.2
+              ],
+              [
+                93.93333333333332,
+                27.2
+              ],
+              [
+                93.93333333333332,
+                27.3
+              ],
+              [
+                93.82198275862068,
+                27.3
+              ],
+              [
+                93.82198275862068,
+                27.2
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Zone A3",
+          "kind": "grid",
+          "flooded_km2": 0.46,
+          "area_km2": 122.1,
+          "pct": 0.4,
+          "severity": "low"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                93.93333333333332,
+                27.2
+              ],
+              [
+                94.04432471264367,
+                27.2
+              ],
+              [
+                94.04432471264367,
+                27.3
+              ],
+              [
+                93.93333333333332,
+                27.3
+              ],
+              [
+                93.93333333333332,
+                27.2
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Zone A4",
+          "kind": "grid",
+          "flooded_km2": 17.34,
+          "area_km2": 121.7,
+          "pct": 14.2,
+          "severity": "moderate"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                94.04432471264367,
+                27.2
+              ],
+              [
+                94.15531609195402,
+                27.2
+              ],
+              [
+                94.15531609195402,
+                27.3
+              ],
+              [
+                94.04432471264367,
+                27.3
+              ],
+              [
+                94.04432471264367,
+                27.2
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Zone A5",
+          "kind": "grid",
+          "flooded_km2": 28.8,
+          "area_km2": 121.7,
+          "pct": 23.7,
+          "severity": "high"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                94.15531609195402,
+                27.2
+              ],
+              [
+                94.26666666666667,
+                27.2
+              ],
+              [
+                94.26666666666667,
+                27.3
+              ],
+              [
+                94.15531609195402,
+                27.3
+              ],
+              [
+                94.15531609195402,
+                27.2
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Zone A6",
+          "kind": "grid",
+          "flooded_km2": 21.55,
+          "area_km2": 122.1,
+          "pct": 17.7,
+          "severity": "high"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                94.26666666666667,
+                27.2
+              ],
+              [
+                94.377658045977,
+                27.2
+              ],
+              [
+                94.377658045977,
+                27.3
+              ],
+              [
+                94.26666666666667,
+                27.3
+              ],
+              [
+                94.26666666666667,
+                27.2
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Zone A7",
+          "kind": "grid",
+          "flooded_km2": 49.83,
+          "area_km2": 121.7,
+          "pct": 41.0,
+          "severity": "severe"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                94.377658045977,
+                27.2
+              ],
+              [
+                94.48864942528735,
+                27.2
+              ],
+              [
+                94.48864942528735,
+                27.3
+              ],
+              [
+                94.377658045977,
+                27.3
+              ],
+              [
+                94.377658045977,
+                27.2
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Zone A8",
+          "kind": "grid",
+          "flooded_km2": 59.17,
+          "area_km2": 121.7,
+          "pct": 48.6,
+          "severity": "severe"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                94.48864942528735,
+                27.2
+              ],
+              [
+                94.6,
+                27.2
+              ],
+              [
+                94.6,
+                27.3
+              ],
+              [
+                94.48864942528735,
+                27.3
+              ],
+              [
+                94.48864942528735,
+                27.2
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Zone A9",
+          "kind": "grid",
+          "flooded_km2": 39.54,
+          "area_km2": 122.1,
+          "pct": 32.4,
+          "severity": "severe"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                93.6,
+                27.1
+              ],
+              [
+                93.71099137931034,
+                27.1
+              ],
+              [
+                93.71099137931034,
+                27.2
+              ],
+              [
+                93.6,
+                27.2
+              ],
+              [
+                93.6,
+                27.1
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Zone B1",
+          "kind": "grid",
+          "flooded_km2": 0.28,
+          "area_km2": 121.7,
+          "pct": 0.2,
+          "severity": "low"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                93.71099137931034,
+                27.1
+              ],
+              [
+                93.82198275862068,
+                27.1
+              ],
+              [
+                93.82198275862068,
+                27.2
+              ],
+              [
+                93.71099137931034,
+                27.2
+              ],
+              [
+                93.71099137931034,
+                27.1
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Zone B2",
+          "kind": "grid",
+          "flooded_km2": 2.25,
+          "area_km2": 121.7,
+          "pct": 1.8,
+          "severity": "low"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                93.82198275862068,
+                27.1
+              ],
+              [
+                93.93333333333332,
+                27.1
+              ],
+              [
+                93.93333333333332,
+                27.2
+              ],
+              [
+                93.82198275862068,
+                27.2
+              ],
+              [
+                93.82198275862068,
+                27.1
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Zone B3",
+          "kind": "grid",
+          "flooded_km2": 4.62,
+          "area_km2": 122.1,
+          "pct": 3.8,
+          "severity": "low"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                93.93333333333332,
+                27.1
+              ],
+              [
+                94.04432471264367,
+                27.1
+              ],
+              [
+                94.04432471264367,
+                27.2
+              ],
+              [
+                93.93333333333332,
+                27.2
+              ],
+              [
+                93.93333333333332,
+                27.1
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Zone B4",
+          "kind": "grid",
+          "flooded_km2": 19.88,
+          "area_km2": 121.7,
+          "pct": 16.3,
+          "severity": "high"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                94.04432471264367,
+                27.1
+              ],
+              [
+                94.15531609195402,
+                27.1
+              ],
+              [
+                94.15531609195402,
+                27.2
+              ],
+              [
+                94.04432471264367,
+                27.2
+              ],
+              [
+                94.04432471264367,
+                27.1
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Zone B5",
+          "kind": "grid",
+          "flooded_km2": 40.36,
+          "area_km2": 121.7,
+          "pct": 33.2,
+          "severity": "severe"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                94.15531609195402,
+                27.1
+              ],
+              [
+                94.26666666666667,
+                27.1
+              ],
+              [
+                94.26666666666667,
+                27.2
+              ],
+              [
+                94.15531609195402,
+                27.2
+              ],
+              [
+                94.15531609195402,
+                27.1
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Zone B6",
+          "kind": "grid",
+          "flooded_km2": 41.28,
+          "area_km2": 122.1,
+          "pct": 33.8,
+          "severity": "severe"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                94.26666666666667,
+                27.1
+              ],
+              [
+                94.377658045977,
+                27.1
+              ],
+              [
+                94.377658045977,
+                27.2
+              ],
+              [
+                94.26666666666667,
+                27.2
+              ],
+              [
+                94.26666666666667,
+                27.1
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Zone B7",
+          "kind": "grid",
+          "flooded_km2": 82.34,
+          "area_km2": 121.7,
+          "pct": 67.7,
+          "severity": "severe"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                94.377658045977,
+                27.1
+              ],
+              [
+                94.48864942528735,
+                27.1
+              ],
+              [
+                94.48864942528735,
+                27.2
+              ],
+              [
+                94.377658045977,
+                27.2
+              ],
+              [
+                94.377658045977,
+                27.1
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Zone B8",
+          "kind": "grid",
+          "flooded_km2": 56.87,
+          "area_km2": 121.7,
+          "pct": 46.7,
+          "severity": "severe"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                94.48864942528735,
+                27.1
+              ],
+              [
+                94.6,
+                27.1
+              ],
+              [
+                94.6,
+                27.2
+              ],
+              [
+                94.48864942528735,
+                27.2
+              ],
+              [
+                94.48864942528735,
+                27.1
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Zone B9",
+          "kind": "grid",
+          "flooded_km2": 14.63,
+          "area_km2": 122.1,
+          "pct": 12.0,
+          "severity": "moderate"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                93.6,
+                27.0
+              ],
+              [
+                93.71099137931034,
+                27.0
+              ],
+              [
+                93.71099137931034,
+                27.1
+              ],
+              [
+                93.6,
+                27.1
+              ],
+              [
+                93.6,
+                27.0
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Zone C1",
+          "kind": "grid",
+          "flooded_km2": 0.73,
+          "area_km2": 121.7,
+          "pct": 0.6,
+          "severity": "low"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                93.71099137931034,
+                27.0
+              ],
+              [
+                93.82198275862068,
+                27.0
+              ],
+              [
+                93.82198275862068,
+                27.1
+              ],
+              [
+                93.71099137931034,
+                27.1
+              ],
+              [
+                93.71099137931034,
+                27.0
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Zone C2",
+          "kind": "grid",
+          "flooded_km2": 7.25,
+          "area_km2": 121.7,
+          "pct": 6.0,
+          "severity": "moderate"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                93.82198275862068,
+                27.0
+              ],
+              [
+                93.93333333333332,
+                27.0
+              ],
+              [
+                93.93333333333332,
+                27.1
+              ],
+              [
+                93.82198275862068,
+                27.1
+              ],
+              [
+                93.82198275862068,
+                27.0
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Zone C3",
+          "kind": "grid",
+          "flooded_km2": 36.7,
+          "area_km2": 122.1,
+          "pct": 30.1,
+          "severity": "severe"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                93.93333333333332,
+                27.0
+              ],
+              [
+                94.04432471264367,
+                27.0
+              ],
+              [
+                94.04432471264367,
+                27.1
+              ],
+              [
+                93.93333333333332,
+                27.1
+              ],
+              [
+                93.93333333333332,
+                27.0
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Zone C4",
+          "kind": "grid",
+          "flooded_km2": 58.79,
+          "area_km2": 121.7,
+          "pct": 48.3,
+          "severity": "severe"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                94.04432471264367,
+                27.0
+              ],
+              [
+                94.15531609195402,
+                27.0
+              ],
+              [
+                94.15531609195402,
+                27.1
+              ],
+              [
+                94.04432471264367,
+                27.1
+              ],
+              [
+                94.04432471264367,
+                27.0
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Zone C5",
+          "kind": "grid",
+          "flooded_km2": 62.31,
+          "area_km2": 121.7,
+          "pct": 51.2,
+          "severity": "severe"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                94.15531609195402,
+                27.0
+              ],
+              [
+                94.26666666666667,
+                27.0
+              ],
+              [
+                94.26666666666667,
+                27.1
+              ],
+              [
+                94.15531609195402,
+                27.1
+              ],
+              [
+                94.15531609195402,
+                27.0
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Zone C6",
+          "kind": "grid",
+          "flooded_km2": 79.17,
+          "area_km2": 122.1,
+          "pct": 64.9,
+          "severity": "severe"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                94.26666666666667,
+                27.0
+              ],
+              [
+                94.377658045977,
+                27.0
+              ],
+              [
+                94.377658045977,
+                27.1
+              ],
+              [
+                94.26666666666667,
+                27.1
+              ],
+              [
+                94.26666666666667,
+                27.0
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Zone C7",
+          "kind": "grid",
+          "flooded_km2": 56.09,
+          "area_km2": 121.7,
+          "pct": 46.1,
+          "severity": "severe"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                94.377658045977,
+                27.0
+              ],
+              [
+                94.48864942528735,
+                27.0
+              ],
+              [
+                94.48864942528735,
+                27.1
+              ],
+              [
+                94.377658045977,
+                27.1
+              ],
+              [
+                94.377658045977,
+                27.0
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Zone C8",
+          "kind": "grid",
+          "flooded_km2": 31.26,
+          "area_km2": 121.7,
+          "pct": 25.7,
+          "severity": "high"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                94.48864942528735,
+                27.0
+              ],
+              [
+                94.6,
+                27.0
+              ],
+              [
+                94.6,
+                27.1
+              ],
+              [
+                94.48864942528735,
+                27.1
+              ],
+              [
+                94.48864942528735,
+                27.0
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Zone C9",
+          "kind": "grid",
+          "flooded_km2": 35.93,
+          "area_km2": 122.1,
+          "pct": 29.4,
+          "severity": "high"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                93.6,
+                26.900000000000002
+              ],
+              [
+                93.71099137931034,
+                26.900000000000002
+              ],
+              [
+                93.71099137931034,
+                27.0
+              ],
+              [
+                93.6,
+                27.0
+              ],
+              [
+                93.6,
+                26.900000000000002
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Zone D1",
+          "kind": "grid",
+          "flooded_km2": 13.6,
+          "area_km2": 121.7,
+          "pct": 11.2,
+          "severity": "moderate"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                93.71099137931034,
+                26.900000000000002
+              ],
+              [
+                93.82198275862068,
+                26.900000000000002
+              ],
+              [
+                93.82198275862068,
+                27.0
+              ],
+              [
+                93.71099137931034,
+                27.0
+              ],
+              [
+                93.71099137931034,
+                26.900000000000002
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Zone D2",
+          "kind": "grid",
+          "flooded_km2": 27.58,
+          "area_km2": 121.7,
+          "pct": 22.7,
+          "severity": "high"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                93.82198275862068,
+                26.900000000000002
+              ],
+              [
+                93.93333333333332,
+                26.900000000000002
+              ],
+              [
+                93.93333333333332,
+                27.0
+              ],
+              [
+                93.82198275862068,
+                27.0
+              ],
+              [
+                93.82198275862068,
+                26.900000000000002
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Zone D3",
+          "kind": "grid",
+          "flooded_km2": 68.96,
+          "area_km2": 122.1,
+          "pct": 56.5,
+          "severity": "severe"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                93.93333333333332,
+                26.900000000000002
+              ],
+              [
+                94.04432471264367,
+                26.900000000000002
+              ],
+              [
+                94.04432471264367,
+                27.0
+              ],
+              [
+                93.93333333333332,
+                27.0
+              ],
+              [
+                93.93333333333332,
+                26.900000000000002
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Zone D4",
+          "kind": "grid",
+          "flooded_km2": 56.66,
+          "area_km2": 121.7,
+          "pct": 46.6,
+          "severity": "severe"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                94.04432471264367,
+                26.900000000000002
+              ],
+              [
+                94.15531609195402,
+                26.900000000000002
+              ],
+              [
+                94.15531609195402,
+                27.0
+              ],
+              [
+                94.04432471264367,
+                27.0
+              ],
+              [
+                94.04432471264367,
+                26.900000000000002
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Zone D5",
+          "kind": "grid",
+          "flooded_km2": 69.74,
+          "area_km2": 121.7,
+          "pct": 57.3,
+          "severity": "severe"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                94.15531609195402,
+                26.900000000000002
+              ],
+              [
+                94.26666666666667,
+                26.900000000000002
+              ],
+              [
+                94.26666666666667,
+                27.0
+              ],
+              [
+                94.15531609195402,
+                27.0
+              ],
+              [
+                94.15531609195402,
+                26.900000000000002
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Zone D6",
+          "kind": "grid",
+          "flooded_km2": 39.09,
+          "area_km2": 122.1,
+          "pct": 32.0,
+          "severity": "severe"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                94.26666666666667,
+                26.900000000000002
+              ],
+              [
+                94.377658045977,
+                26.900000000000002
+              ],
+              [
+                94.377658045977,
+                27.0
+              ],
+              [
+                94.26666666666667,
+                27.0
+              ],
+              [
+                94.26666666666667,
+                26.900000000000002
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Zone D7",
+          "kind": "grid",
+          "flooded_km2": 31.64,
+          "area_km2": 121.7,
+          "pct": 26.0,
+          "severity": "high"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                94.377658045977,
+                26.900000000000002
+              ],
+              [
+                94.48864942528735,
+                26.900000000000002
+              ],
+              [
+                94.48864942528735,
+                27.0
+              ],
+              [
+                94.377658045977,
+                27.0
+              ],
+              [
+                94.377658045977,
+                26.900000000000002
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Zone D8",
+          "kind": "grid",
+          "flooded_km2": 58.58,
+          "area_km2": 121.7,
+          "pct": 48.1,
+          "severity": "severe"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                94.48864942528735,
+                26.900000000000002
+              ],
+              [
+                94.6,
+                26.900000000000002
+              ],
+              [
+                94.6,
+                27.0
+              ],
+              [
+                94.48864942528735,
+                27.0
+              ],
+              [
+                94.48864942528735,
+                26.900000000000002
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Zone D9",
+          "kind": "grid",
+          "flooded_km2": 65.38,
+          "area_km2": 122.1,
+          "pct": 53.6,
+          "severity": "severe"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                93.6,
+                26.8
+              ],
+              [
+                93.71099137931034,
+                26.8
+              ],
+              [
+                93.71099137931034,
+                26.900000000000002
+              ],
+              [
+                93.6,
+                26.900000000000002
+              ],
+              [
+                93.6,
+                26.8
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Zone E1",
+          "kind": "grid",
+          "flooded_km2": 62.37,
+          "area_km2": 121.7,
+          "pct": 51.3,
+          "severity": "severe"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                93.71099137931034,
+                26.8
+              ],
+              [
+                93.82198275862068,
+                26.8
+              ],
+              [
+                93.82198275862068,
+                26.900000000000002
+              ],
+              [
+                93.71099137931034,
+                26.900000000000002
+              ],
+              [
+                93.71099137931034,
+                26.8
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Zone E2",
+          "kind": "grid",
+          "flooded_km2": 46.86,
+          "area_km2": 121.7,
+          "pct": 38.5,
+          "severity": "severe"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                93.82198275862068,
+                26.8
+              ],
+              [
+                93.93333333333332,
+                26.8
+              ],
+              [
+                93.93333333333332,
+                26.900000000000002
+              ],
+              [
+                93.82198275862068,
+                26.900000000000002
+              ],
+              [
+                93.82198275862068,
+                26.8
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Zone E3",
+          "kind": "grid",
+          "flooded_km2": 32.71,
+          "area_km2": 122.1,
+          "pct": 26.8,
+          "severity": "high"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                93.93333333333332,
+                26.8
+              ],
+              [
+                94.04432471264367,
+                26.8
+              ],
+              [
+                94.04432471264367,
+                26.900000000000002
+              ],
+              [
+                93.93333333333332,
+                26.900000000000002
+              ],
+              [
+                93.93333333333332,
+                26.8
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Zone E4",
+          "kind": "grid",
+          "flooded_km2": 22.84,
+          "area_km2": 121.7,
+          "pct": 18.8,
+          "severity": "high"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                94.04432471264367,
+                26.8
+              ],
+              [
+                94.15531609195402,
+                26.8
+              ],
+              [
+                94.15531609195402,
+                26.900000000000002
+              ],
+              [
+                94.04432471264367,
+                26.900000000000002
+              ],
+              [
+                94.04432471264367,
+                26.8
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Zone E5",
+          "kind": "grid",
+          "flooded_km2": 24.41,
+          "area_km2": 121.7,
+          "pct": 20.1,
+          "severity": "high"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                94.15531609195402,
+                26.8
+              ],
+              [
+                94.26666666666667,
+                26.8
+              ],
+              [
+                94.26666666666667,
+                26.900000000000002
+              ],
+              [
+                94.15531609195402,
+                26.900000000000002
+              ],
+              [
+                94.15531609195402,
+                26.8
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Zone E6",
+          "kind": "grid",
+          "flooded_km2": 27.77,
+          "area_km2": 122.1,
+          "pct": 22.7,
+          "severity": "high"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                94.26666666666667,
+                26.8
+              ],
+              [
+                94.377658045977,
+                26.8
+              ],
+              [
+                94.377658045977,
+                26.900000000000002
+              ],
+              [
+                94.26666666666667,
+                26.900000000000002
+              ],
+              [
+                94.26666666666667,
+                26.8
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Zone E7",
+          "kind": "grid",
+          "flooded_km2": 47.63,
+          "area_km2": 121.7,
+          "pct": 39.1,
+          "severity": "severe"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                94.377658045977,
+                26.8
+              ],
+              [
+                94.48864942528735,
+                26.8
+              ],
+              [
+                94.48864942528735,
+                26.900000000000002
+              ],
+              [
+                94.377658045977,
+                26.900000000000002
+              ],
+              [
+                94.377658045977,
+                26.8
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Zone E8",
+          "kind": "grid",
+          "flooded_km2": 47.25,
+          "area_km2": 121.7,
+          "pct": 38.8,
+          "severity": "severe"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                94.48864942528735,
+                26.8
+              ],
+              [
+                94.6,
+                26.8
+              ],
+              [
+                94.6,
+                26.900000000000002
+              ],
+              [
+                94.48864942528735,
+                26.900000000000002
+              ],
+              [
+                94.48864942528735,
+                26.8
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Zone E9",
+          "kind": "grid",
+          "flooded_km2": 48.95,
+          "area_km2": 122.1,
+          "pct": 40.1,
+          "severity": "severe"
+        }
+      }
+    ]
+  },
+  "zone_kind": "grid",
+  "exposure": null,
+  "rainfall_mm": null,
+  "alerts": [
+    {
+      "level": "severe",
+      "title": "Severe flooding across the region",
+      "detail": "1,640 km\u00b2 under water, 29.92% of the area."
+    },
+    {
+      "level": "severe",
+      "title": "34 zones at high risk",
+      "detail": "Most affected: Zone B7, Zone C6, Zone D5 and 31 more."
+    }
+  ]
+}

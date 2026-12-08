@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FloodWatch India</title>
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='12' fill='%230a1824'/%3E%3Cpath d='M6 27c4.500-5 8.500-5 12 0s7.500 5 12 0 8.500-5 12 0' fill='none' stroke='%2335e0d0' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<button id="railToggle" class="rail-toggle" aria-label="Show regions and controls" aria-expanded="false">
+  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+</button>
+
+<aside class="rail" id="rail">
+  <header class="brand">
+    <svg class="logo" viewBox="0 0 48 48" aria-hidden="true">
+      <circle cx="24" cy="24" r="21" fill="none" stroke="currentColor" stroke-opacity=".35" stroke-width="1.5"/>
+      <circle cx="24" cy="24" r="13" fill="none" stroke="currentColor" stroke-opacity=".35" stroke-width="1.5"/>
+      <path d="M5 27c4.5-5 8.5-5 12 0s7.5 5 12 0 8.5-5 14 0" fill="none" stroke="#35e0d0" stroke-width="3" stroke-linecap="round"/>
+    </svg>
+    <div>
+      <h1>FloodWatch India</h1>
+      <p>Flood maps from Sentinel-1 radar</p>
+    </div>
+  </header>
+
+  <p class="sys" id="sys" role="status"><span class="dot"></span><span id="sysText">Connecting to the backend</span></p>
+
+  <section class="block">
+    <h2>Regions</h2>
+    <ul class="regions" id="regionList"></ul>
+  </section>
+
+  <section class="block">
+    <h2>Data source</h2>
+    <div class="seg" id="modeSeg" role="radiogroup" aria-label="Data source">
+      <button role="radio" aria-checked="true" data-mode="auto">Auto</button>
+      <button role="radio" aria-checked="false" data-mode="demo">Demo</button>
+      <button role="radio" aria-checked="false" data-mode="real">Real</button>
+    </div>
+    <p class="hint" id="modeHint"></p>
+    <button id="analyzeBtn" class="primary" disabled>Analyze region</button>
+    <div class="progress" id="progress" hidden>
+      <div class="bar"><i id="barFill"></i></div>
+      <ol id="steps"></ol>
+    </div>
+  </section>
+
+  <section class="block" id="notifyBlock">
+    <h2>Phone alerts</h2>
+    <label class="switch"><input type="checkbox" id="nEnabled"><span>Send alerts to my phone</span></label>
+    <ol class="help">
+      <li>Install the free <b>ntfy</b> app on your phone.</li>
+      <li>In the app, tap + and subscribe to this topic:</li>
+    </ol>
+    <div class="field">
+      <input id="nTopic" type="text" spellcheck="false" autocomplete="off" placeholder="Press New to create a topic" aria-label="ntfy topic">
+      <button class="ghost" id="nGen">New</button>
+    </div>
+    <p class="hint tight">Alert me when risk reaches</p>
+    <div class="seg" id="nSev" role="radiogroup" aria-label="Alert level">
+      <button role="radio" aria-checked="false" data-sev="moderate">Moderate</button>
+      <button role="radio" aria-checked="true" data-sev="high">High</button>
+      <button role="radio" aria-checked="false" data-sev="severe">Severe</button>
+    </div>
+    <button class="ghost wide" id="nTest">Send test alert</button>
+    <details>
+      <summary>Use Telegram instead</summary>
+      <div class="field col">
+        <input id="nTgToken" type="password" autocomplete="off" placeholder="Bot token from BotFather" aria-label="Telegram bot token">
+        <input id="nTgChat" type="text" autocomplete="off" placeholder="Your chat ID" aria-label="Telegram chat ID">
+      </div>
+    </details>
+    <p class="hint" id="nStatus">Needs internet on the laptop. Use your phone's hotspot if the venue has none.</p>
+  </section>
+
+  <section class="block">
+    <h2>Recent runs</h2>
+    <ul class="history" id="history"><li class="muted">No runs yet.</li></ul>
+  </section>
+</aside>
+
+<main class="stage">
+  <div id="map" aria-label="Flood map of India"></div>
+
+  <div class="viewbar" role="toolbar" aria-label="Map view">
+    <div class="seg" id="viewSeg" role="radiogroup" aria-label="Map view">
+      <button role="radio" aria-checked="true" data-view="flood">Flood extent</button>
+      <button role="radio" aria-checked="false" data-view="compare">Before and after</button>
+      <button role="radio" aria-checked="false" data-view="radar">Radar view</button>
+    </div>
+    <div class="seg" id="baseSeg" role="radiogroup" aria-label="Basemap">
+      <button role="radio" aria-checked="true" data-base="dark">Dark</button>
+      <button role="radio" aria-checked="false" data-base="sat">Satellite</button>
+    </div>
+    <button class="toggle" id="zonesToggle" aria-pressed="false">Risk zones</button>
+    <button class="toggle ask" id="chatToggle" aria-pressed="false">Ask AI</button>
+    <label class="opacity">Flood opacity
+      <input type="range" id="opacity" min="20" max="100" value="85">
+    </label>
+  </div>
+
+  <div class="divider" id="divider" hidden>
+    <span class="tag left">Before</span><span class="grip" tabindex="0" role="slider" aria-label="Before and after split" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50"></span><span class="tag right">After</span>
+  </div>
+
+  <div class="empty" id="empty">
+    <h2 id="emptyTitle">Pick a region to begin</h2>
+    <p id="emptyBody">Choose a flood-prone area from the list. Run an analysis to map the water on a radar scene and watch the flood spread over time.</p>
+  </div>
+
+  <aside class="insight" id="insight" hidden>
+    <header>
+      <h3 id="iName"></h3>
+      <div class="chips"><span class="chip" id="iMode"></span><span class="chip" id="iMethod"></span></div>
+    </header>
+
+    <div class="alerts" id="alerts" hidden></div>
+
+    <div class="reading">
+      <svg class="gauge" id="gauge" viewBox="0 0 70 200" role="img" aria-label="Flood severity gauge">
+        <defs><clipPath id="gClip"><rect x="14" y="8" width="20" height="184" rx="10"/></clipPath></defs>
+        <rect x="14" y="8" width="20" height="184" rx="10" class="g-track"/>
+        <g clip-path="url(#gClip)"><rect id="gFill" x="14" y="8" width="20" height="184" class="g-fill"/></g>
+        <g class="g-ticks">
+          <line x1="34" x2="42" y1="167.5" y2="167.5"/><text x="46" y="170.8">2%</text>
+          <line x1="34" x2="42" y1="130.7" y2="130.7"/><text x="46" y="134">5%</text>
+          <line x1="34" x2="42" y1="69.3" y2="69.3"/><text x="46" y="72.6">10%</text>
+        </g>
+      </svg>
+      <div class="figures">
+        <div class="big"><span id="nFlood">0</span><small>km² flooded</small></div>
+        <div class="sev" id="sevBadge"><i></i><span>Low</span></div>
+        <div class="pair">
+          <div><b id="nPct">0</b><small>% of the area</small></div>
+          <div><b id="nPerm">0</b><small>km² permanent water</small></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="mix" id="mix" aria-hidden="true"><i class="m-flood"></i><i class="m-perm"></i><i class="m-dry"></i></div>
+    <ul class="legend">
+      <li><i class="m-flood"></i>Flooded <b id="lFlood"></b></li>
+      <li><i class="m-perm"></i>Permanent water <b id="lPerm"></b></li>
+      <li><i class="m-dry"></i>Dry land <b id="lDry"></b></li>
+    </ul>
+
+    <section class="sub" id="zoneSec" hidden>
+      <h4 id="zoneTitle">Most affected zones</h4>
+      <ul class="zonelist" id="zoneList"></ul>
+    </section>
+
+    <section class="sub" id="expoSec" hidden>
+      <h4>Estimated exposure</h4>
+      <div class="expo">
+        <div><b id="epeople">0</b><small>people</small></div>
+        <div><b id="ecrop">0</b><small>km² cropland</small></div>
+        <div><b id="ebuilt">0</b><small>km² built-up</small></div>
+      </div>
+      <p class="note" id="expoNote"></p>
+    </section>
+
+    <dl class="facts">
+      <div><dt>Area covered</dt><dd id="fArea"></dd></div>
+      <div><dt>Period</dt><dd id="fPeriod"></dd></div>
+      <div id="fRainRow" hidden><dt>Rain before the event</dt><dd id="fRain"></dd></div>
+      <div><dt>Processed in</dt><dd id="fTime"></dd></div>
+    </dl>
+
+    <div class="actions">
+      <a class="ghost" id="exportMask" download>Save flood mask</a>
+      <button class="ghost" id="copySummary">Copy summary</button>
+    </div>
+    <div class="actions"><a class="ghost report" id="reportBtn" target="_blank" rel="noopener">Download PDF report</a></div>
+  </aside>
+
+  <section class="strip" id="strip" hidden aria-label="Flood timeline">
+    <button class="play" id="playBtn" aria-label="Play flood timeline">
+      <svg id="icPlay" viewBox="0 0 24 24" width="22" height="22"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>
+      <svg id="icPause" viewBox="0 0 24 24" width="22" height="22" hidden><path d="M7 5h4v14H7zM13 5h4v14h-4z" fill="currentColor"/></svg>
+    </button>
+    <div class="readout"><b id="rLabel"></b><span id="rVal"></span></div>
+    <div class="hydro-wrap" id="hydroWrap">
+      <svg id="hydro" role="slider" tabindex="0" aria-label="Flood timeline, drag to scrub"></svg>
+      <div class="tip" id="tip"></div>
+    </div>
+  </section>
+
+  <aside class="chat" id="chat" hidden aria-label="Ask the analysis assistant">
+    <header>
+      <div><h3>Ask about this analysis</h3><p id="cModelLine">Local AI, runs on your laptop</p></div>
+      <div class="chat-actions">
+        <button class="icon" id="cNew" aria-label="Start a new chat" title="New chat">+</button>
+        <button class="icon" id="cGear" aria-label="AI settings" title="Settings" aria-expanded="false">&#9881;</button>
+        <button class="icon" id="cClose" aria-label="Close chat" title="Close">&times;</button>
+      </div>
+    </header>
+    <div class="chat-settings" id="cSettings" hidden>
+      <label>Local AI program
+        <select id="cProvider"><option value="ollama">Ollama</option><option value="openai">LM Studio or llama.cpp</option></select>
+      </label>
+      <label>Address <input id="cUrl" type="text" spellcheck="false" autocomplete="off"></label>
+      <label>Model
+        <select id="cModel"><option value="">First available</option></select>
+      </label>
+      <div class="row">
+        <button class="ghost" id="cDetect">Detect</button>
+        <button class="ghost" id="cRefresh">Load models</button>
+        <button class="primary small" id="cSave">Save</button>
+      </div>
+      <p class="note" id="cStatus"></p>
+    </div>
+    <div class="chat-log" id="cLog" aria-live="polite"></div>
+    <div class="chips-row" id="cChips"></div>
+    <form class="chat-input" id="cForm">
+      <textarea id="cInput" rows="1" placeholder="Ask a question about the analysis" aria-label="Your question"></textarea>
+      <button type="submit" class="send" id="cSend" aria-label="Send">&#10148;</button>
+    </form>
+  </aside>
+
+  <div class="net-chip" id="netChip" hidden>No internet. Showing the built-in map grid. Everything else still works.</div>
+  <div class="toasts" id="toasts" aria-live="polite"></div>
+</main>
+
+<script src="vendor/leaflet/leaflet.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
